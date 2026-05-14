@@ -4,17 +4,17 @@ import { SkeletonCard } from "@/components/Skeleton";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Users | User Operations",
-  description: "Browse and manage all users with activity insights",
+  title: "Pengguna | Operasi Pengguna",
+  description: "Telusuri dan kelola semua pengguna dengan wawasan aktivitas",
 };
 
 export default function UsersPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-gray-900">Users</h1>
+        <h1 className="text-2xl font-bold text-gray-900">Pengguna</h1>
         <p className="text-sm text-gray-500 mt-1">
-          Browse users with their post and todo activity.
+          Telusuri pengguna dengan aktivitas post dan todo mereka.
         </p>
       </div>
       <Suspense
